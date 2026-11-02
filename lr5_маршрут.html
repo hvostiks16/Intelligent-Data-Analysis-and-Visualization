@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_4f811ddab750d7f12a24eddc600f7880 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_4f811ddab750d7f12a24eddc600f7880" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_4f811ddab750d7f12a24eddc600f7880 = L.map(
+                "map_4f811ddab750d7f12a24eddc600f7880",
+                {
+                    center: [49.41897619545454, 26.989488153771592],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 14,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_fe2ffd784c1a3a6dbd86e365187c77e1 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 16,
+  "maxNativeZoom": 16,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Esri, DeLorme, NAVTEQ",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_fe2ffd784c1a3a6dbd86e365187c77e1.addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var poly_line_98d0ccedd6bb44c4ae5cf7b98fcf68af = L.polyline(
+                [[49.4164816, 27.0098669], [49.416306, 27.0097687], [49.4163186, 27.0097179], [49.4165098, 27.0089448], [49.4170115, 27.0092228], [49.4168445, 27.0099345], [49.4169229, 27.0099822], [49.4171665, 27.010138], [49.4171451, 27.0102246], [49.4171451, 27.0102246], [49.4179582, 27.0106936], [49.4180253, 27.0105195], [49.4187915, 27.0085333], [49.418852, 27.0083748], [49.418852, 27.0083748], [49.4188994, 27.0010017], [49.4189392, 27.0008416], [49.4189792, 27.00068], [49.4188955, 27.0004929], [49.4192936, 26.9983269], [49.4193063, 26.9982581], [49.4192662, 26.9982233], [49.419297, 26.9980831], [49.41924, 26.998031], [49.4195983, 26.9964113], [49.4197331, 26.9957619], [49.4199449, 26.9948794], [49.4205442, 26.9933006], [49.4205741, 26.9932218], [49.4206189, 26.9931076], [49.420645, 26.9930412], [49.4205761, 26.9929783], [49.4205108, 26.9924838], [49.4205438, 26.9924055], [49.4206338, 26.9921736], [49.4206338, 26.9921736], [49.4206516, 26.9921894], [49.4210869, 26.9919096], [49.4211553, 26.9917363], [49.4211867, 26.9916552], [49.4213788, 26.9911927], [49.4215945, 26.9906738], [49.4215945, 26.9906738], [49.421803, 26.9901703], [49.4218594, 26.9902263], [49.4220077, 26.9898485], [49.4220286, 26.9897931], [49.4221071, 26.9895965], [49.4221537, 26.98948], [49.4225971, 26.9883699], [49.4226312, 26.9884011], [49.4230641, 26.9873681], [49.4230641, 26.9873681], [49.4230947, 26.987308], [49.4231283, 26.9872378], [49.4230847, 26.98717], [49.4229954, 26.9870541], [49.4227518, 26.9867519], [49.4223829, 26.9862943], [49.4222958, 26.9861863], [49.4218627, 26.9856422], [49.4220528, 26.9852471], [49.4221256, 26.9852626], [49.4221256, 26.9852626], [49.4223105, 26.9849001], [49.4223611, 26.9847993], [49.4224176, 26.9846842], [49.4225933, 26.9843359], [49.4228351, 26.9838719], [49.4229467, 26.9840077], [49.4229851, 26.9839308], [49.4230139, 26.9838714], [49.4233084, 26.9842287], [49.4233084, 26.9842287], [49.4230139, 26.9838714], [49.4221869, 26.9828339], [49.4221869, 26.9826973], [49.4221177, 26.9826835], [49.4221724, 26.9822333], [49.4222405, 26.9816392], [49.4221655, 26.9816215], [49.4217931, 26.9815257], [49.4218382, 26.9811055], [49.4218131, 26.9809333], [49.4217619, 26.9807994], [49.421812, 26.9803697], [49.4216812, 26.9803324], [49.4212547, 26.9802138], [49.4206029, 26.9800191], [49.4205002, 26.979991], [49.4204466, 26.9799764], [49.4203499, 26.9790908], [49.4202689, 26.9789475], [49.419985, 26.9788875], [49.4197911, 26.978834], [49.4196511, 26.9785028], [49.4193449, 26.978419], [49.4191572, 26.9783735], [49.4189915, 26.9781464], [49.4190113, 26.977967], [49.4190113, 26.977967], [49.4189649, 26.977955], [49.4188795, 26.977933], [49.4190019, 26.9768204], [49.4190186, 26.9766683], [49.4190186, 26.9766683], [49.4190423, 26.9764516], [49.4189583, 26.9764299], [49.4190371, 26.9757094], [49.4189746, 26.9756735], [49.4181985, 26.9752577], [49.4181462, 26.9752242], [49.4181013, 26.9751955], [49.4173636, 26.9747866], [49.4173206, 26.9748023], [49.4172507, 26.9747662], [49.4172174, 26.9747491], [49.4170324, 26.9745402], [49.4164792, 26.9742246], [49.4163923, 26.9742354], [49.4162494, 26.9741264], [49.4161232, 26.9740311], [49.415908, 26.9738962], [49.4156976, 26.9737644], [49.4154394, 26.9736374], [49.4153735, 26.9735779], [49.4153281, 26.9735355], [49.4150446, 26.9733602], [49.4130682, 26.9720688], [49.4129407, 26.9719881], [49.4129944, 26.9718106], [49.4124558, 26.9714527], [49.411601, 26.9708682], [49.4111773, 26.9705955], [49.4104165, 26.9701005], [49.4098072, 26.9697045], [49.4090277, 26.9691976], [49.4086621, 26.968953], [49.4082372, 26.9679265], [49.4078072, 26.9676136], [49.4075929, 26.9673906], [49.4067368, 26.9662166], [49.4070212, 26.9656174], [49.407397, 26.9649067], [49.4071949, 26.9646512], [49.4071346, 26.9645812], [49.4073259, 26.9642219], [49.4074877, 26.9639093], [49.4075146, 26.9638573], [49.4077177, 26.9634758], [49.4076822, 26.9634097], [49.4074673, 26.9630497], [49.4073942, 26.9629303], [49.4072523, 26.9627085], [49.4071698, 26.9625894], [49.4072794, 26.9619653], [49.407297, 26.9619149], [49.4074929, 26.9615161], [49.4077791, 26.9618739], [49.4077791, 26.9618739], [49.4074929, 26.9615161], [49.407297, 26.9619149], [49.4072794, 26.9619653], [49.4071698, 26.9625894], [49.4072523, 26.9627085], [49.4073942, 26.9629303], [49.4074673, 26.9630497], [49.4076822, 26.9634097], [49.4077177, 26.9634758], [49.4075146, 26.9638573], [49.4074877, 26.9639093], [49.4073259, 26.9642219], [49.4071346, 26.9645812], [49.4071949, 26.9646512], [49.407397, 26.9649067], [49.4070212, 26.9656174], [49.4067368, 26.9662166], [49.4075929, 26.9673906], [49.4078072, 26.9676136], [49.4076363, 26.9679962], [49.407807, 26.9682028], [49.4077065, 26.9683702], [49.407967, 26.9688608], [49.4081294, 26.9691299], [49.4086707, 26.9700514], [49.4087093, 26.9701181], [49.4093333, 26.9711964], [49.4099196, 26.9721962], [49.4099842, 26.9723064], [49.4107829, 26.9736164], [49.4108644, 26.9737501], [49.4111445, 26.973959], [49.4118683, 26.9742234], [49.4120336, 26.9742637], [49.4125904, 26.9743993], [49.4126278, 26.9744084], [49.4128216, 26.9744556], [49.4141248, 26.974773], [49.4148479, 26.9745736], [49.41489, 26.9746729], [49.4154458, 26.9761497], [49.4159106, 26.9776677], [49.4160823, 26.9792605], [49.4161386, 26.9797313], [49.4164789, 26.9819494], [49.4168954, 26.9843081], [49.4170632, 26.9852486], [49.4172221, 26.986158], [49.4179461, 26.9902616], [49.4179879, 26.9904948], [49.4180117, 26.9906293], [49.4181491, 26.9914068], [49.4181636, 26.9915092], [49.4185508, 26.9941051], [49.4186272, 26.9955603], [49.4186278, 26.9956124], [49.4183184, 26.9995336], [49.4181116, 27.0001828], [49.41817, 27.0002152], [49.4182708, 27.0003754], [49.4181151, 27.000596], [49.4185674, 27.0008479], [49.4173054, 27.0060265], [49.4168909, 27.0074148], [49.4168008, 27.0077767], [49.4165522, 27.0087745], [49.4165098, 27.0089448], [49.4163186, 27.0097179], [49.416306, 27.0097687], [49.4164816, 27.0098669]],
+                {"bubblingMouseEvents": true, "color": "#d62728", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#d62728", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            poly_line_98d0ccedd6bb44c4ae5cf7b98fcf68af.bindTooltip(
+                `<div>
+                     маршрут по ребрах графа (оптимум, 10 пам’яток)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_97ad906c2c1706914337e639a670628f = L.polyline(
+                [[49.41655445, 27.010198092396678], [49.41706525, 27.01021755], [49.4187632, 27.0078774], [49.4205066, 26.9921689], [49.4215796, 26.9904955], [49.4230828, 26.9876648], [49.4221, 26.9851586], [49.423308, 26.9839551], [49.4191084, 26.977917], [49.41901025, 26.97674434909081], [49.4076596, 26.9619724], [49.41655445, 27.010198092396678]],
+                {"bubblingMouseEvents": true, "color": "#1f4e9c", "dashArray": "8 8", "dashOffset": null, "fill": false, "fillColor": "#1f4e9c", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            poly_line_97ad906c2c1706914337e639a670628f.bindTooltip(
+                `<div>
+                     прямі відрізки між точками
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_6fce463907434948d9ea05a80e502d09 = L.marker(
+                [49.41655445, 27.010198092396678],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_a052dd2daebcc9d46621bfcafeea6624 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#2e7d32;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e\u0421\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_6fce463907434948d9ea05a80e502d09.bindTooltip(
+                `<div>
+                     0. СТАРТ: Залізничний вокзал Хмельницький
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6fce463907434948d9ea05a80e502d09.setIcon(div_icon_a052dd2daebcc9d46621bfcafeea6624);
+            
+    
+            var marker_4f6895e92f5dc6261985cf10f8fd6e71 = L.marker(
+                [49.41706525, 27.01021755],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_c7e8ca00d4837524197dfc007b3432e0 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e1\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_4f6895e92f5dc6261985cf10f8fd6e71.bindTooltip(
+                `<div>
+                     1. Богдан Хмельницький
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4f6895e92f5dc6261985cf10f8fd6e71.setIcon(div_icon_c7e8ca00d4837524197dfc007b3432e0);
+            
+    
+            var marker_371a6e7024e3a1103f76d3d3c867f9c2 = L.marker(
+                [49.4187632, 27.0078774],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_5aa4c18235211a207f8f0ca60c8a9413 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e2\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_371a6e7024e3a1103f76d3d3c867f9c2.bindTooltip(
+                `<div>
+                     2. Mi-8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_371a6e7024e3a1103f76d3d3c867f9c2.setIcon(div_icon_5aa4c18235211a207f8f0ca60c8a9413);
+            
+    
+            var marker_6b4df0c98a16051e36b260eec5fcd1ff = L.marker(
+                [49.4205066, 26.9921689],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_cc90b759446cfed34b8434106da714f0 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e3\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_6b4df0c98a16051e36b260eec5fcd1ff.bindTooltip(
+                `<div>
+                     3. Вічний вогонь
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6b4df0c98a16051e36b260eec5fcd1ff.setIcon(div_icon_cc90b759446cfed34b8434106da714f0);
+            
+    
+            var marker_0a3b33b7ed140c0f80ff11e85807de8c = L.marker(
+                [49.4215796, 26.9904955],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_bb3c3dafd2697a7a510f8e3dbd982832 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e4\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_0a3b33b7ed140c0f80ff11e85807de8c.bindTooltip(
+                `<div>
+                     4. Хмельницький музей-студія фотомистецтва
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0a3b33b7ed140c0f80ff11e85807de8c.setIcon(div_icon_bb3c3dafd2697a7a510f8e3dbd982832);
+            
+    
+            var marker_cadfa3886f1cf700e338fc612d337dfb = L.marker(
+                [49.4230828, 26.9876648],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_c422343716e67a396fa699c7e0755ca0 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e5\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_cadfa3886f1cf700e338fc612d337dfb.bindTooltip(
+                `<div>
+                     5. Хмельницький обласний художній музей
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cadfa3886f1cf700e338fc612d337dfb.setIcon(div_icon_c422343716e67a396fa699c7e0755ca0);
+            
+    
+            var marker_ed49d9ba7739ae1ea0b37ca760a1cf92 = L.marker(
+                [49.4221, 26.9851586],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_b5dba3618febb767b8a16c4084c6e436 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e6\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_ed49d9ba7739ae1ea0b37ca760a1cf92.bindTooltip(
+                `<div>
+                     6. Тарас Шевченко
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ed49d9ba7739ae1ea0b37ca760a1cf92.setIcon(div_icon_b5dba3618febb767b8a16c4084c6e436);
+            
+    
+            var marker_09bd0a1e368c4186efc8dcac8fd678f5 = L.marker(
+                [49.423308, 26.9839551],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_2706dbec8fc281f8b517751b98df3268 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e7\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_09bd0a1e368c4186efc8dcac8fd678f5.bindTooltip(
+                `<div>
+                     7. Хмельницький обласний літературний музей
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_09bd0a1e368c4186efc8dcac8fd678f5.setIcon(div_icon_2706dbec8fc281f8b517751b98df3268);
+            
+    
+            var marker_b42fc149835fb059989d6de347fd7e73 = L.marker(
+                [49.4191084, 26.977917],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_ef311691fc4766901ef6634abda85e00 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e8\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_b42fc149835fb059989d6de347fd7e73.bindTooltip(
+                `<div>
+                     8. Старий особняк
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b42fc149835fb059989d6de347fd7e73.setIcon(div_icon_ef311691fc4766901ef6634abda85e00);
+            
+    
+            var marker_61fb309ad93dd123083acbdef3f92ffe = L.marker(
+                [49.41901025, 26.97674434909081],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_5429f6d273d0c40700396c4377bdcea7 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e9\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_61fb309ad93dd123083acbdef3f92ffe.bindTooltip(
+                `<div>
+                     9. Пам'ятник Богданові Хмельницькому
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_61fb309ad93dd123083acbdef3f92ffe.setIcon(div_icon_5429f6d273d0c40700396c4377bdcea7);
+            
+    
+            var marker_74ad0ea354dda287d34dc9fc5828ecc2 = L.marker(
+                [49.4076596, 26.9619724],
+                {
+}
+            ).addTo(map_4f811ddab750d7f12a24eddc600f7880);
+        
+    
+            var div_icon_7983d42f4c85ad979c82d1e8c732ca23 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#222;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font-weight:700;border:2px solid #fff\"\u003e10\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_74ad0ea354dda287d34dc9fc5828ecc2.bindTooltip(
+                `<div>
+                     10. Ботанічний сад ХНУ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_74ad0ea354dda287d34dc9fc5828ecc2.setIcon(div_icon_7983d42f4c85ad979c82d1e8c732ca23);
+            
+</script>
+</html>
